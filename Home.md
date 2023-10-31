@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-![ttt](./public/favicon.ico)
+![ttt](.public/favicon.ico)
