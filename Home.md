@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-![ttt](.)
+![ttt](.blob/master/public/favicon.ico)
