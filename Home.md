@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-![ttt](./zalo_last_screenshot.png)
+![ttt](./master/zalo_last_screenshot.png)
